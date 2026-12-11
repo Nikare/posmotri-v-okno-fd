@@ -67,6 +67,7 @@ ol {
 }
 
 .result__video-container {
+  position: relative;
   width: 100%;
   height: 386px;
   margin-bottom: 16px;
@@ -187,8 +188,8 @@ ol {
 }
 
 .search-form__submit-button {
-  min-width: 194px;
   align-self: flex-end;
+  min-width: 194px;
 }
 
 .more-button {
@@ -214,6 +215,7 @@ ol {
 }
 
 .content__list-container {
+  position: relative;
   display: flex;
   flex-direction: column;
   row-gap: 30px;
@@ -221,7 +223,7 @@ ol {
   margin-top: 26px;
   padding-right: 3px;
   padding-left: 2px;
-  overflow-y: auto;
+  overflow: hidden auto;
 }
 
 .content__list {
