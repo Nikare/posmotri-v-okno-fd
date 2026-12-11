@@ -104,11 +104,11 @@ ol {
   align-items: center;
   column-gap: 5px;
   width: fit-content;
-  padding: 1px;
 }
 
 .search-form__label:has(:focus-visible) {
   outline: 1px solid white;
+  outline-offset: 1px;
 }
 
 .search-form__textfield {
@@ -150,12 +150,49 @@ ol {
   opacity: 1;
 }
 
-.search-form__label-text {
-  border-bottom: 1px solid transparent;
+.search-form__label:hover .search-form__label-text {
+  text-decoration: underline;
 }
 
-.search-form__label:hover .search-form__label-text {
-  border-bottom-color: white;
+.search-form__label:has(.search-form__checkbox) {
+  cursor: pointer;
+}
+
+.button {
+  border: 1px solid white;
+  padding: 10px;
+  color: inherit;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: inherit;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.button:active {
+  background-color: #545050;
+}
+
+.button:hover {
+  text-decoration: underline;
+}
+
+.button:focus {
+  outline: none;
+}
+
+.button:focus-visible {
+  outline: 1px solid white;
+  outline-offset: 1px;
+}
+
+.search-form__submit-button {
+  min-width: 194px;
+  align-self: flex-end;
+}
+
+.more-button {
+  width: 100%;
 }
 
 /* Details */
@@ -182,7 +219,8 @@ ol {
   row-gap: 30px;
   height: 298px;
   margin-top: 26px;
-  padding-left: 5px;
+  padding-right: 3px;
+  padding-left: 2px;
   overflow-y: auto;
 }
 
